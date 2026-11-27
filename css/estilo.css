@@ -1,0 +1,54 @@
+body {
+font-family: 'Nunito', sans-serif;
+background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+min-height: 100vh;
+}
+
+.card {
+border: none;
+border-radius: 16px;
+box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+background: #ffffff;
+}
+
+h2, h3 {
+font-weight: 800;
+color: #fd7e14;
+}
+
+.table {
+background: white;
+border-radius: 12px;
+overflow: hidden;
+box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.table thead.table-warning th {
+background-color: #fd7e14 !important;
+color: white;
+border: none;
+}
+
+.btn-warning {
+background-color: #fd7e14;
+border: none;
+color: white;
+font-weight: 700;
+border-radius: 8px;
+transition: all 0.3s ease;
+}
+
+.btn-warning:hover {
+background-color: #e8650a;
+color: white;
+transform: translateY(-2px);
+}
+
+.form-control, .form-select {
+border-radius: 8px;
+border: 1px solid #ced4da;
+}
+.form-control:focus, .form-select:focus {
+box-shadow: 0 0 0 0.25rem rgba(253, 126, 20, 0.25);
+border-color: #fd7e14;
+}
